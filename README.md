@@ -2,6 +2,8 @@
 
 The `carbium` command line for Windows, as one binary without Node.
 
+Get a free key at [carbium.sh](https://carbium.sh). [API docs](https://carbium.sh/docs) | [SDKs and tools](https://carbium.sh/sdk) | [Plans](https://carbium.sh/pricing.md)
+
 ```pwsh
 scoop bucket add carbium https://github.com/carbium-sh/scoop-bucket
 scoop install carbium/carbium
